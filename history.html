@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>  Academic Guide  </title>
+  <link rel="stylesheet" href="./style.css" />  
+<style>
+ul {
+list-style: none;
+margin: 0;
+padding: 0;
+}
+li {
+  position: relative;
+  display: inline-block;
+  padding: 10px 20px;
+  color: black;
+  cursor: pointer;
+}
+  li:hover {
+  background: #003060;
+}
+  li ul {
+  display: none;
+  position: absolute;
+  top: 100%; /* places it below Home */
+  left: 0;
+  padding: 0;
+  min-width: 100px;
+  z-index: 1000;
+}
+li:hover ul {
+  display: block;
+}
+li ul li {
+  display: block;
+  padding: 10px;
+  background: #004080;
+  white-space: nowrap;
+}
+li ul li:hover {
+  background: #003060;
+}
+.about-text {
+  margin-top: 350px;
+}
+
+.hero {
+  height: 250vh;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 40px;
+  margin-top: 100px;
+}
+.image-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.image-box img {
+  width: 80%;
+  height: 500px;
+  max-width: 500px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  border-radius: 25px;
+}
+.text-box {
+  flex: 1;
+  padding: 30px;
+  color: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  line-height: 1.6;
+  font-size: 18px;
+  }
+.text-box p {
+    margin: 0;
+  }
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .image-box img {
+    width: 100%;
+  }
+
+  .text-box {
+    margin-top: 20px;
+  }
+}
+.newbreed {
+height: 100px;
+text-align: center;
+justify-content: center;
+}
+.card {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%234a90e2" width="1200" height="600"/><circle fill="%23f39c12" cx="200" cy="150" r="50" opacity="0.3"/><circle fill="%23e74c3c" cx="800" cy="400" r="70" opacity="0.2"/><circle fill="%2327ae60" cx="1000" cy="200" r="40" opacity="0.3"/></svg>');
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 24px;
+}
+.block {
+  margin-bottom: 28px;
+}
+.year {
+  font-size: 1.30rem;
+  font-weight: 700;
+  letter-spacing: .3px;
+}
+.img-wrap{
+  margin-top:12px;
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid #eee;
+  }
+.img-wrap img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+</style>  
+</head>
+<body >
+<header>
+  <div class="header-content">
+  <div class="logo">
+  <div class="logo-icon">FDC</div>
+    <h1>FIRST DIVINE COLLEGE </h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home">Home</a>
+          <ul>
+            <li><a href="foundersNote.html"> Founder's Note</a></li>
+            <li>Newbreed At A Glance</li>
+            <li>Codes And Policies</li>
+            <li>School Pledge and Anthem</li>
+            <li>Parents</li>
+            <li>News</li>
+            <li>Safeguarding</li>
+            <li>Gallery</li>
+            <li>Accreditations and Affiliations</li>
+          </ul>
+        </li>
+        <li><a href="about">About</a></li>
+        <li><a href="programs">Programs</a></li>
+        <li><a href="features">Features</a></li>
+      <li><a href="contact">Contact</a></li>
+      </ul>
+    </nav>
+    </div>
+</header>
+<section class="hero">
+  <div class="hero-content">
+      <h2>OUR STORY</h2>
+
+      <div class="about-text">
+      <h3>It all began with a strong desire for creating a nurturing environment to give his kids, the best private home education.</h3>
+  </div>
+
+  <div class="container">
+    <div class="image-box">
+      <img src="diala.jpg" alt="School Image">
+      
+      <p style="color: white; margin-top: 12px; text-align: center;"> High Chief (Mr) Fidelis Nnamdi Diala</p>
+    </div>
+    <div class="text-box">
+      <p>
+        In the vibrant neighbourhood of Yanlemo Naibawa, Mr Fidelis Diala, took a break from his lecturing job to care for his 3 children. 
+        His strong desire to provide his two sons (Matthew and John) with a nurturing education led him to teach them at home. 
+        During this period, his friends and family took notice, and requested to bring their young children to him. 
+        Enthusiastically, he converted a room in his home to a primary, teaching 15 children daily.
+      </p>
+      <p>
+        With the family moving to a new home on Yanlemo Area to accommodate his large family, he convinced his wife, Mrs Mary Nkiru Diala, 
+        to use the old house and convert it to a school. But what would he name the school?
+      </p>
+    </div>
+  </div>
+</section>
+<div class="newbreed">
+  <h2 style="margin-top: 35px;">  A strong Christian by faith, he thought of the name Vision, but decided on First Divine Newbreed College.</h2>
+</div>
+
+<main class="card">
+    <section class="block">
+      <p class="year">1977 — First Divine Newbreed School is Born</p>
+      <div class="img-wrap">
+        <img src="image3.jpg" alt="">
+      </div>
+    </section>
+
+    <section class="block">
+      <p>
+        On September 3rd, 1977, First Divine Newbreed College officially welcomed 15 students to the school. 
+        With Mr Diala, the Head Master/Director, Mrs Diala, assistant Head Mistress, he and his team had a goal to provide the nurturing environment to give 
+        the students the best private education in Nigeria. By the end of the academic year, 
+        the students had grown to 31.
+      </p>
+      <div class="img-wrap">
+        <img src="image2.jpg" alt="">
+      </div>
+    </section>
+  </main>
+  <div class="newbreed">
+  <h2 style="margin-top: 35px;"> A growing demand for another school branch encourages Mr/Mrs Diala to open a new location beside their first school</h2>
+  </div>
+
+<footer>
+    <p>© 2024 First Divine College. All rights reserved. | Excellence in Education Since Our Foundation</p>
+</footer>
+
+
+</body>

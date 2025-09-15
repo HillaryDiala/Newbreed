@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>  Academic Guide  </title>
+  <link rel="stylesheet" href="./style.css" />  
+<style>
+ul {
+list-style: none;
+margin: 0;
+padding: 0;
+}
+li {
+  position: relative;
+  display: inline-block;
+  padding: 10px 20px;
+  color: black;
+  cursor: pointer;
+}
+  li:hover {
+  background: #003060;
+}
+  li ul {
+  display: none;
+  position: absolute;
+  top: 100%; /* places it below Home */
+  left: 0;
+  padding: 0;
+  min-width: 100px;
+  z-index: 1000;
+}
+li:hover ul {
+  display: block;
+}
+li ul li {
+  display: block;
+  padding: 10px;
+  background: #004080;
+  white-space: nowrap;
+}
+li ul li:hover {
+  background: #003060;
+}
+.about-text {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298, #00c6ff);
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.about-text:hover {
+transform: scale(1.05);
+box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+.about-text h3 {
+font-size: 24px;
+font-weight: bold;
+line-height: 1.4;
+}
+</style>  
+</head>
+<body >
+<header>
+  <div class="header-content">
+  <div class="logo">
+  <div class="logo-icon">FDC</div>
+    <h1>FIRST DIVINE COLLEGE </h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home">Home</a>
+          <ul>
+            <li><a href="history.html">History</a></li>
+            <li><a href="foundersNote.html">Founder's Note</a></li>
+            <li>Managing Director's Note</li>
+            <li>Newbreed At A Glance</li>
+            <li>Codes And Policies</li>
+            <li>School Pledge and Anthem</li>
+            <li>Parents</li>
+            <li>News</li>
+            <li>Safeguarding</li>
+            <li>Gallery</li>
+            <li>Accreditations and Affiliations</li>
+          </ul>
+        </li>
+        <li><a href="about">About</a></li>
+        <li><a href="programs">Programs</a></li>
+        <li><a href="features">Features</a></li>
+      <li><a href="contact">Contact</a></li>
+      </ul>
+    </nav>
+    </div>
+</header>
+<section class="hero">
+  <div class="hero-content">
+      <h2>FOUNDER'S NOTE</h2>
+  </div>
+</section>
+
+
+<footer>
+    <p>© 2024 First Divine College. All rights reserved. | Excellence in Education Since Our Foundation</p>
+</footer>
+
+
+</body>
